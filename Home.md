@@ -2,5 +2,5 @@
 
 <!-- - Downloads (coming soon) -->
 - Contributing to the project
-- Posting issues
+- [Posting issues](Posting_issues)
 
