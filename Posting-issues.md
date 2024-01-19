@@ -1,5 +1,5 @@
 To post a security issue, or communicate with the author(s) privately via this site, please import the following GPG / OpenPGP key and use it to encrypt your message:
-<!-- expired key -->
+<em>key expired</em>
 <!--pre>
 -----BEGIN PGP PUBLIC KEY BLOCK-----
 mQINBF4+bI4BEADjs7qU7fnc18hw/CQo/7cK+D6DvW4Mu+icu/nsBz57Ffy79FUs
